@@ -1,0 +1,63 @@
+{
+    "TranslationProperties": {
+        "Name": "server.items.Hopper.name"
+    },
+    "ItemLevel": 200,
+    "Icon": "Icons/ItemsGenerated/Hopper.png",
+    "Categories": [
+        "Blocks.Technical"
+    ],
+    "PlayerAnimationsId": "Block",
+    "Set": "Metal",
+    "BlockType": {
+        "Material": "Solid",
+        "DrawType": "Cube",
+        "Group": "Metal",
+        "Flags": {
+            "IsContainer": true
+        },
+        "Gathering": {
+            "Breaking": {
+                "GatherType": "Pickaxe"
+            }
+        },
+        "BlockParticleSetId": "Metal",
+        "Textures": [
+            {
+                "All": "BlockTextures/Example_Block.png",
+                "Weight": 1
+            }
+        ],
+        "ParticleColor": "#6B6B6B",
+        "BlockSoundSetId": "Metal"
+    },
+    "Tags": {
+        "Type": [
+            "Technical",
+            "Container",
+            "Automation"
+        ]
+    },
+    "ItemSoundSetId": "ISS_Blocks_Metal",
+    "States": {
+        "Down": {
+            "Default": true
+        },
+        "North": {},
+        "South": {},
+        "East": {},
+        "West": {}
+    },
+    "IconProperties": {
+        "Scale": 0.58823,
+        "Rotation": [
+            22.5,
+            45,
+            22.5
+        ],
+        "Translation": [
+            0,
+            -13.5
+        ]
+    }
+}
